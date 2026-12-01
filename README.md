@@ -153,7 +153,7 @@ The dataset is divided into training, validation, and testing subsets to evaluat
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/DeflectEdge-2.0.git
+git clone https://github.com/nutanrai7710-boop/DeflectEdge-2.0.git
 ```
 
 ### Step 2: Navigate to the Project
@@ -236,7 +236,7 @@ streamlit run path/to/dashboard.py
 
 ## 🔗 13. GitHub Repository
 
-**Repository:** [DeflectEdge 2.0](https://github.com/YOUR-USERNAME/DeflectEdge-2.0)
+**Repository:** [DeflectEdge 2.0](https://github.com/nutanrai7710-boop/DeflectEdge-2.0)
 
 ---
 

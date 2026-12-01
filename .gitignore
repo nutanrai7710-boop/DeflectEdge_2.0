@@ -1,0 +1,42 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Cache and temporary files
+.pytest_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+secret.txt
+backend/secret.txt
+
+# Backup files
+
+
+# Backup files
+*.backup_*
+desktop.ini

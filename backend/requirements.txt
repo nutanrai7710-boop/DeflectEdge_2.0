@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn
+slowapi
+pydantic
+streamlit
+requests
+pandas
+numpy
+scikit-learn
+joblib
+pyarrow
